@@ -1,0 +1,120 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    margin-top: 200px;
+    background: #fff;
+    padding-bottom: 30px;
+    width: 600px;
+    border-radius: 5px;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.text {
+    color: rgb(79, 34, 169);
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.underline {
+    width: 60px;
+    height: 5px;
+    background: rgb(79, 34, 169);
+    border-radius: 10px;
+}
+
+.inputs {
+    margin-top: 55px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.input {
+    display: flex;
+    align-items: center;
+    margin: auto;
+    width: 480px;
+    height: 80px;
+    background: #eaeaea;
+    border-radius: 6px;
+}
+
+.input input {
+    height: 50px;
+    width: 400px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #797979;
+    font-size: 20px;
+}
+
+
+
+.input img {
+    margin: 0px 30px;
+    width: 25px;
+    height: 25px;
+}
+
+
+.forgot-password {
+    padding-left: 62px;
+    margin-top: 27px;
+    color: #797979;
+    font-size: 16px;
+}
+
+.forgot-password span {
+    color: rgb(79, 34, 169);
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.forgot-password span:hover {
+    text-decoration: underline;
+}
+
+.submit-container {
+    display: flex;
+    gap: 30px;
+    margin: 60px auto;
+}
+
+.submit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 59px;
+    color: #fff;
+    background: rgb(79, 34, 169);
+    border-radius: 50px;
+    font-size: 19px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submit:hover {
+    background: rgb(60, 20, 140);
+    transform: scale(1.05);
+}
+
+.submit.gray {
+    background: #eaeaea;
+    color: #676767;
+}
+
+.submit.gray:hover {
+    background: #d0d0d0;
+}
